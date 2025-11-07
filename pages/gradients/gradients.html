@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1e1e1e;
+            color: #f0f0f0;
+            padding: 10px;
+        }
+        h1, h2 {
+            color: #fff;
+        }
+
+        .wrapper {
+            display: inline-block;
+            width: 300px;
+            margin: 10px;
+            background: #2a2a2a;
+            border: 1px solid #444;
+            vertical-align: top;
+        }
+
+        .box {
+            height: 180px;
+        }
+
+        .code-block { 
+            display: block;
+            padding: 10px;
+            background: #111;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 13px;
+            color: #ff9a9e;
+            border-top: 1px solid #444;
+        }
+
+        .b1 { background: linear-gradient(#e66465, #9198e5); }
+        .b2 { background: linear-gradient(to right, #ff7e5f, #feb47b); }
+        .b3 { background: linear-gradient(to bottom right, #6a11cb, #2575fc); }
+        .b4 { background: linear-gradient(45deg, #f093fb, #f5576c); }
+        .b5 { background: linear-gradient(120deg, #a1c4fd, #c2e9fb); }
+        .b6 { background: linear-gradient(to right, red, orange, yellow, green, blue); }
+        .b7 { background: linear-gradient(to right, #f00 0%, #ff0 50%, #00f 100%); }
+        .b8 { background: linear-gradient(to right, #000 50%, #fff 50%); }
+
+        .b9 { background: radial-gradient(#f8ff00, #3ad59f); }
+        .b10 { background: radial-gradient(circle, #f43b47, #453a94); }
+        .b11 { background: radial-gradient(circle at top left, #a8ff78, #78ffd6); }
+        .b12 { background: radial-gradient(ellipse at center, #ff512f, #dd2476); }
+        .b13 { background: radial-gradient(closest-side at 30% 70%, #00c9ff, #92fe9d); }
+        .b14 { background: radial-gradient(farthest-corner at 40px 40px, #fbc2eb, #a6c1ee); }
+        .b15 { background: radial-gradient(circle, red 20%, yellow 50%, green 80%); }
+        .b16 { background: radial-gradient(circle, #fff 25%, #000 25%, #000 50%, #fff 50%, #fff 75%, #000 75%); }
+
+        .b17 { background: conic-gradient(#ff9a9e, #fad0c4, #ff9a9e); }
+        .b18 { background: conic-gradient(from 90deg, #d4fc79, #96e6a1); }
+        .b19 { background: conic-gradient(at 30% 70%, red, yellow, green); }
+        .b20 { background: conic-gradient(red 0deg 90deg, yellow 90deg 180deg, green 180deg 270deg, blue 270deg 360deg); }
+        
+        .b21 { background: repeating-linear-gradient(45deg, #444, #444 10px, #333 10px, #333 20px); }
+        .b22 { background: repeating-radial-gradient(circle, #f9d423 10%, #ff4e50 20%); }
+
+    </style>
+</head>
+<body>
+    <h1>Градієнти</h1>
+
+    <h2>Linear-gradient</h2>
+
+    <div class="wrapper">
+        <div class="box b1"></div>
+        <code class="code-block">background: linear-gradient(#e66465, #9198e5);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b2"></div>
+        <code class="code-block">background: linear-gradient(to right, #ff7e5f, #feb47b);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b3"></div>
+        <code class="code-block">background: linear-gradient(to bottom right, #6a11cb, #2575fc);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b4"></div>
+        <code class="code-block">background: linear-gradient(45deg, #f093fb, #f5576c);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b5"></div>
+        <code class="code-block">background: linear-gradient(120deg, #a1c4fd, #c2e9fb);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b6"></div>
+        <code class="code-block">background: linear-gradient(to right, red, orange, yellow, green, blue);</code>
+    </div>
+    
+    <div class="wrapper">
+        <div class="box b7"></div>
+        <code class="code-block">background: linear-gradient(to right, #f00 0%, #ff0 50%, #00f 100%);</code>
+    </div>
+    
+    <div class="wrapper">
+        <div class="box b8"></div>
+        <code class="code-block">background: linear-gradient(to right, #000 50%, #fff 50%);</code>
+    </div>
+
+    <h2>Radial-gradient</h2>
+
+    <div class="wrapper">
+        <div class="box b9"></div>
+        <code class="code-block">background: radial-gradient(#f8ff00, #3ad59f);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b10"></div>
+        <code class="code-block">background: radial-gradient(circle, #f43b47, #453a94);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b11"></div>
+        <code class="code-block">background: radial-gradient(circle at top left, #a8ff78, #78ffd6);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b12"></div>
+        <code class="code-block">background: radial-gradient(ellipse at center, #ff512f, #dd2476);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b13"></div>
+        <code class="code-block">background: radial-gradient(closest-side at 30% 70%, #00c9ff, #92fe9d);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b14"></div>
+        <code class="code-block">background: radial-gradient(farthest-corner at 40px 40px, #fbc2eb, #a6c1ee);</code>
+    </div>
+    
+    <div class="wrapper">
+        <div class="box b15"></div>
+        <code class="code-block">background: radial-gradient(circle, red 20%, yellow 50%, green 80%);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b16"></div>
+        <code class="code-block">background: radial-gradient(circle, #fff 25%, #000 25%, #000 50%, #fff 50%, #fff 75%, #000 75%);</code>
+    </div>
+
+    <h2>Conic-gradient</h2>
+
+    <div class="wrapper">
+        <div class="box b17"></div>
+        <code class="code-block">background: conic-gradient(#ff9a9e, #fad0c4, #ff9a9e);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b18"></div>
+        <code class="code-block">background: conic-gradient(from 90deg, #d4fc79, #96e6a1);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b19"></div>
+        <code class="code-block">background: conic-gradient(at 30% 70%, red, yellow, green);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b20"></div>
+        <code class="code-block">background: conic-gradient(red 0deg 90deg, yellow 90deg 180deg, green 180deg 270deg, blue 270deg 360deg);</code>
+    </div>
+
+    <h2>Repeating-gradient</h2>
+
+    <div class="wrapper">
+        <div class="box b21"></div>
+        <code class="code-block">background: repeating-linear-gradient(45deg, #444, #444 10px, #333 10px, #333 20px);</code>
+    </div>
+
+    <div class="wrapper">
+        <div class="box b22"></div>
+        <code class="code-block">background: repeating-radial-gradient(circle, #f9d423 10%, #ff4e50 20%);</code>
+    </div>
+</body>
+</html>

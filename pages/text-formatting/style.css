@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e1e;
+    color: #e0e0e0;
+    padding: 20px;
+}
+
+p {
+    background: #2a2a2a;
+    padding: 15px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+h1, h2 {
+    color: #fff;
+    border-bottom: 1px solid #555;
+}
+
+.font-pacifico {
+    font-family: 'Pacifico', cursive;
+    font-size: 22px;
+}
+
+.font-roboto-slab {
+    font-family: 'Roboto Slab', serif;
+}
+
+.font-style-italic {
+    font-style: italic;
+}
+
+.font-variant-caps {
+    font-variant: small-caps;
+}
+
+.font-weight-bold {
+    font-weight: 700;
+}
+
+.font-size-large {
+    font-size: 24px;
+}
+
+.line-height-tall {
+    line-height: 2.5;
+}
+
+.font-shorthand {
+    font: italic small-caps 700 18px/1.6 'Roboto Slab', serif;
+}
+
+.deco-overline {
+    text-decoration: overline;
+}
+
+.deco-wavy-underline {
+    text-decoration: underline wavy red;
+}
+
+.deco-shorthand {
+    text-decoration: line-through dotted blue 2px;
+}
+
+.shadow-simple {
+    text-shadow: 1px 1px 2px #000;
+}
+
+.shadow-neon {
+    color: #fff;
+    background: #111;
+    text-shadow: 0 0 5px #fff, 
+                 0 0 10px #fff, 
+                 0 0 20px #00aaff, 
+                 0 0 30px #00aaff;
+}
+
+.highlight-span {
+    color: #ffc2c2;
+    font-weight: bold;
+    background: #502d2d;
+    padding: 2px 5px;
+    border-radius: 3px;
+    border-bottom: 2px solid #ff8a8a;
+}

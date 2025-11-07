@@ -1,0 +1,81 @@
+body {
+    background: #1e1e1a;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1, h2, p {
+    color: #fff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+p {
+    border-bottom: none;
+    font-weight: bold;
+    color: #aaa;
+}
+
+ul, ol, dl {
+    background: #2a2a2a;
+    border: 1px solid #444;
+    padding: 20px;
+    margin: 10px 0 20px 0;
+    border-radius: 5px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.list-circle {
+    list-style-type: circle;
+}
+
+.list-square {
+    list-style-type: square;
+}
+
+.list-image {
+    list-style: none;
+}
+
+.list-image li {
+    position: relative;
+    padding-left: 30px;
+}
+
+.list-image li::before {
+    content: '';
+    display: block;
+    background-image: url('images/marker.png');
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 16px;
+    height: 16px;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.multi-level ul,
+.multi-level ol {
+    background: #333;
+    margin-top: 10px;
+}
+
+.definition-list dt {
+    font-weight: bold;
+    color: #00aaff;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+.definition-list dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    color: #ccc;
+}
